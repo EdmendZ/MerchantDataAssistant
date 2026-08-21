@@ -1,4 +1,4 @@
-# Merchant Data Assistant（掌柜问数）
+# Merchant Data Assistant
 
 Merchant Data Assistant 是一个面向零售数据分析场景的自然语言问数示例项目。用户在网页中输入中文业务问题，后端通过元数据与指标知识库召回上下文、生成并校验 SQL、查询数据仓库，最后以流式进度和表格形式返回结果。
 
